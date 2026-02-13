@@ -1,0 +1,140 @@
+{
+  "title": "Happy Toes",
+  "author": "Bryan Anthony Spruk",
+  "genre": "Poetry Anthology",
+  "sections": 26,
+  "segments": [
+    "audiobook_output\\happy_toes\\00_preface.mp3",
+    "audiobook_output\\happy_toes\\01.mp3",
+    "audiobook_output\\happy_toes\\02.mp3",
+    "audiobook_output\\happy_toes\\03.mp3",
+    "audiobook_output\\happy_toes\\04.mp3",
+    "audiobook_output\\happy_toes\\05.mp3",
+    "audiobook_output\\happy_toes\\06.mp3",
+    "audiobook_output\\happy_toes\\07.mp3",
+    "audiobook_output\\happy_toes\\08.mp3",
+    "audiobook_output\\happy_toes\\09.mp3",
+    "audiobook_output\\happy_toes\\10.mp3",
+    "audiobook_output\\happy_toes\\11.mp3",
+    "audiobook_output\\happy_toes\\12.mp3",
+    "audiobook_output\\happy_toes\\13.mp3",
+    "audiobook_output\\happy_toes\\14.mp3",
+    "audiobook_output\\happy_toes\\15.mp3",
+    "audiobook_output\\happy_toes\\16.mp3",
+    "audiobook_output\\happy_toes\\17.mp3",
+    "audiobook_output\\happy_toes\\18.mp3",
+    "audiobook_output\\happy_toes\\19.mp3",
+    "audiobook_output\\happy_toes\\20.mp3",
+    "audiobook_output\\happy_toes\\21.mp3",
+    "audiobook_output\\happy_toes\\22.mp3",
+    "audiobook_output\\happy_toes\\23.mp3",
+    "audiobook_output\\happy_toes\\24.mp3",
+    "audiobook_output\\happy_toes\\25.mp3"
+  ],
+  "voice_configurations": {
+    "Bryan Anthony Spruk": {
+      "voice": "phil",
+      "gender": "male",
+      "style": "warm_fatherly",
+      "description": "Warm, fatherly American male narrator - genuine and loving",
+      "accent": "american",
+      "emotion": "loving"
+    },
+    "Jane Austen": {
+      "voice": "phil",
+      "gender": "female",
+      "style": "elegant_british",
+      "description": "Elegant British female voice - refined, witty, and observant",
+      "accent": "british",
+      "emotion": "witty"
+    },
+    "Mark Twain": {
+      "voice": "jim",
+      "gender": "male",
+      "style": "folksy_american",
+      "description": "Folksy American male voice - humorous, down-to-earth, wise",
+      "accent": "american",
+      "emotion": "humorous"
+    },
+    "Maya Angelou": {
+      "voice": "phil",
+      "gender": "female",
+      "style": "powerful_resonant",
+      "description": "Powerful, dignified female voice - empowering and resilient",
+      "accent": "american",
+      "emotion": "dignified"
+    },
+    "Emily Dickinson": {
+      "voice": "phil",
+      "gender": "female",
+      "style": "introspective_quiet",
+      "description": "Delicate, contemplative female voice - introspective and profound",
+      "accent": "american",
+      "emotion": "contemplative"
+    },
+    "Franz Kafka": {
+      "voice": "jim",
+      "gender": "male",
+      "style": "anxious_european",
+      "description": "Uneasy European male voice - anxious, metaphorical, alienated",
+      "accent": "european",
+      "emotion": "uneasy"
+    },
+    "Oscar Wilde": {
+      "voice": "phil",
+      "gender": "male",
+      "style": "witty_irish",
+      "description": "Elegant Irish male voice - witty, paradoxical, sophisticated",
+      "accent": "irish",
+      "emotion": "sophisticated"
+    },
+    "Robert Frost": {
+      "voice": "jim",
+      "gender": "male",
+      "style": "rural_american",
+      "description": "Grounded American male voice - philosophical, rural wisdom",
+      "accent": "american",
+      "emotion": "philosophical"
+    },
+    "Virginia Woolf": {
+      "voice": "phil",
+      "gender": "female",
+      "style": "stream_of_consciousness",
+      "description": "Fluid British female voice - introspective, psychological depth",
+      "accent": "british",
+      "emotion": "introspective"
+    },
+    "Sylvia Plath": {
+      "voice": "phil",
+      "gender": "female",
+      "style": "passionate_intense",
+      "description": "Passionate American female voice - intense, confessional, raw",
+      "accent": "american",
+      "emotion": "passionate"
+    },
+    "Walt Whitman": {
+      "voice": "jim",
+      "gender": "male",
+      "style": "expansive_american",
+      "description": "Expansive American male voice - democratic, celebratory, free verse",
+      "accent": "american",
+      "emotion": "celebratory"
+    },
+    "Ernest Hemingway": {
+      "voice": "jim",
+      "gender": "male",
+      "style": "spare_american",
+      "description": "Spare American male voice - economical, understated, direct",
+      "accent": "american",
+      "emotion": "direct"
+    },
+    "Leo Tolstoy": {
+      "voice": "phil",
+      "gender": "male",
+      "style": "philosophical_russian",
+      "description": "Philosophical Russian male voice - profound, moral, epic",
+      "accent": "european",
+      "emotion": "profound"
+    }
+  }
+}

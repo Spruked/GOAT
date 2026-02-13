@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+PIPFILE.lock
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+.virtualenv/
+
+# Vault Data (contains sensitive certificates)
+vault/
+!vault/.gitkeep
+!vault/certificates/.gitkeep
+!vault/events/.gitkeep
+!vault/skg/.gitkeep
+
+# Cryptographic Keys (NEVER commit!)
+keys/
+!keys/.gitkeep
+*.key
+*.pem
+*.crt
+
+# Generated Outputs
+output/
+!output/.gitkeep
+*.pdf
+!output/certificates/.gitkeep
+!output/qr_codes/.gitkeep
+test_output/
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+*.tar
+*.tar.gz
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Environment Variables
+.env
+.env.local
+.env.*.local

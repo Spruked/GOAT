@@ -1,0 +1,25 @@
+{
+  "tiered_categories": {
+    "Masterclass Builder": ["Mini → $29", "Standard → $49", "Deep Dive → $89", "Elite → $189"],
+    "Audiobook Suite": ["Mini → $29", "Standard → $69", "Premium → $129", "Legacy → $249"],
+    "Coaching Program System": ["Mini → $39", "Signature → $89", "High-Ticket → $179", "Empire → $349"],
+    "GOAT Vault & Perma-Storage": ["Basic (IPFS) → $29", "Pro (IPFS+Arweave) → $69", "Immortal (All Chains) → $129", "Dynasty (TrueMark+GDIS) → $299"]
+  },
+  "flat_categories": {
+    "Booklet Maker": "$9–$35 (Print-ready booklets from any content)",
+    "Podcast Maker": "$55–$125 (Professional podcast episodes)",
+    "Audiobook Maker": "$60–$130 (ACX-ready audiobooks with watermarked preview)",
+    "Promo & Social Media Kits": "$12–$25",
+    "AI Artwork Pack": "$19–$49",
+    "Merch Template Pack": "$25–$55",
+    "Print-on-Demand Setup Kit": "$39–$89",
+    "Domain Prep (TrueMark)": "$10–$20",
+    "Complete Asset ZIP": "$10–$15"
+  },
+  "bundles": {
+    "Content Creator Starter": "$79 (Booklet Maker + Promo Kit + AI Art)",
+    "Professional Publisher": "$149 (Booklet + Podcast Maker + Merch Templates)",
+    "Complete Media Suite": "$249 (All Makers + POD Setup + Domain Prep)",
+    "Enterprise Creator": "$399 (Everything + Vault Dynasty + TrueMark Legacy)"
+  }
+}
